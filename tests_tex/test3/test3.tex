@@ -1,0 +1,42 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[backend=biber,style=chem-rsc]{biblatex}
+\begin{filecontents}{\jobname.bib}
+@article{A1,
+author = {}
+}
+@article{A2,
+author = {}
+}
+@article{B1,
+author = {}
+}
+@article{A3,
+author = {}
+}
+@article{A4,
+author = {}
+}
+@article{A5,
+author = {}
+}
+@article{B2,
+author = {}
+}
+@article{C1,
+author = {}
+}
+@article{B3,
+author = {}
+}
+\end{filecontents}
+\addbibresource{\jobname.bib}
+
+\begin{document}
+\begin{enumerate}
+\item p1.c1.\autocite{A1,A2,A3,A4,A5}
+\item p1.c1.\autocite{B1,A1,A3,B2,B3}
+\item p1.c2.\autocite{B2,C1,A2}
+\end{enumerate}
+\end{document}

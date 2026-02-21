@@ -1,0 +1,190 @@
+\documentclass[twocolumn]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[backend=biber,style=chem-rsc]{biblatex}
+\usepackage{color}
+\DeclareFieldFormat{labelnumber}{\textcolor{red}{#1}}
+
+\addbibresource{test4.bib}
+
+\begin{document}
+\begin{enumerate}
+\item p1.c1.\autocite{A1}
+\item p1.c1.\autocite{A2}
+\item p1.c2.\autocite{A3}
+%
+\item p2.c1.\autocite{A4}
+\item p2.c1.\autocite{A5}
+\item p2.c1.\autocite{A5}
+\item p2.c1.\autocite{A10, A8, A9, A7, A6}
+\item p2.c1.\autocite{A11, A12}
+\item p2.c2.\autocite{A3}
+\item p2.c2.\autocite{A13}
+\item p2.c2.\autocite{A14}
+\item p2.c2.\autocite{A15}
+%
+\item p3.c1.\autocite{A16, A17}
+\item p3.c1.\autocite{A18}
+\item p3.c1.\autocite{A20, A19}
+\item p3.c1.\autocite{A21}
+\item p3.c1.\autocite{A23, A22}
+\item p3.c1.\autocite{A24}
+\item p3.c1.\autocite{A26, A25, A27}
+\item p3.c1.\autocite{A29, A28}
+\item p3.c1.\autocite{A28}
+\item p3.c2.\autocite{A30}
+\item p3.c2.\autocite{A36, A34, A31, A33, A35, A32}
+\item p3.c2.\autocite{A38, A37}
+\item p3.c2.\autocite{A45, A43, A42, A44, A39, A40, A41}
+\item p3.c2.\autocite{A56, A58, A57, A64, A68, A55, A65, A52, A53, A51, A60, A46, A54, A61, A62, A49, A59, A63, A50, A48, A66, A67, A47}
+\item p3.c2.\autocite{A69}
+\item p3.c2.\autocite{A70}
+\item p3.c2.\autocite{A71}
+\item p3.c2.\autocite{A72}
+\item p3.c2.\autocite{A73}
+\item p3.c2.\autocite{A74}
+\item p3.c2.\autocite{A21}
+\item p3.c2.\autocite{A23, A22}
+\item p3.c2.\autocite{A24}
+\item p3.c2.\autocite{A25}
+%
+\item p4.c1.\autocite{A78, A77, A76, A75}
+\item p4.c1.\autocite{A79}
+\item p4.c1.\autocite{A79}
+\item p4.c1.\autocite{A56, A65, A80}
+\item p4.c1.\autocite{A35}
+\item p4.c1.\autocite{A81}
+\item p4.c1.\autocite{A72}
+\item p4.c2.\autocite{A64, A82, A84, A83}
+\item p4.c2.\autocite{A85}
+\item p4.c2.\autocite{A86}
+\item p4.c2.\autocite{A71}
+\item p4.c2.\autocite{A78}
+%
+\item p5.c1.\autocite{A87}
+\item p5.c1.\autocite{A60}
+\item p5.c1.\autocite{A88}
+\item p5.c1.\autocite{A90, A89}
+\item p5.c1.\autocite{A91}
+\item p5.c1.\autocite{A92}
+\item p5.c1.\autocite{A93, A94, A95}
+\item p5.c1.\autocite{A92}
+\item p5.c1.\autocite{A98, A97, A96}
+\item p5.c1.\autocite{A99, A100}
+\item p5.c1.\autocite{A101}
+\item p5.c1.\autocite{A103, A102}
+\item p5.c1.\autocite{A71}
+\item p5.c1.\autocite{A104}
+\item p5.c1.\autocite{A105, A106}
+\item p5.c1.\autocite{A107}
+\item p5.c1.\autocite{A110, A111, A108, A109}
+\item p5.c2.\autocite{A113}
+\item p5.c2.\autocite{A58, A114}
+\item p5.c2.\autocite{A115, A119, A118, A120, A116, A117, A121}
+\item p5.c2.\autocite{A15, A85, A112}
+%
+\item p6.c1.\autocite{A115}
+\item p6.c1.\autocite{A115}
+\item p6.c1.\autocite{A117}
+\item p6.c1.\autocite{A117}
+\item p6.c1.\autocite{A11, A31, A32, A57, A64, A68, A55, A65, A71, A119, A118, A120, A116, A117, A121}
+\item p6.c1.\autocite{A64, A55, A120, A116, A117}
+\item p6.c1.\autocite{A117}
+\item p6.c1.\autocite{A117}
+\item p6.c1.\autocite{A117}
+\item p6.c1.\autocite{A16, A31, A32, A41, A56, A58, A57, A64, A68, A55, A65, A52, A80, A116, A117, A121, A127, A125, A122, A129, A128, A123, A124, A126}
+\item p6.c1.\autocite{A81}
+\item p6.c1.\autocite{A81, A131, A130}
+\item p6.c1.\autocite{A34, A73, A131}
+\item p6.c2.\autocite{A69, A131}
+\item p6.c2.\autocite{A71}
+\item p6.c2.\autocite{A126}
+%
+\item p7.c1.\autocite{A125}
+\item p7.c1.\autocite{A132}
+\item p7.c1.\autocite{A57, A59, A80, A117, A127, A132, A133}
+\item p7.c1.\autocite{A65, A52, A53, A51, A74, A113, A119, A116, A123}
+\item p7.c1.\autocite{A128}
+\item p7.c1.\autocite{A134}
+\item p7.c1.\autocite{A64, A68, A65, A59, A125, A124}
+\item p7.c1.\autocite{A85}
+\item p7.c2.\autocite{A39, A65, A137}
+\item p7.c2.\autocite{A39}
+\item p7.c2.\autocite{A33}
+\item p7.c2.\autocite{A33}
+\item p7.c2.\autocite{A33, A80, A114, A141, A139, A140, A138, A142}
+\item p7.c2.\autocite{A114}
+\item p7.c2.\autocite{A114, A139, A140, A138}
+\item p7.c2.\autocite{A103, A135}
+\item p7.c2.\autocite{A114, A138}
+\item p7.c2.\autocite{A130}
+\item p7.c2.\autocite{A114, A141, A139, A140, A138}
+\item p7.c2.\autocite{A32, A55, A60, A118, A120, A116, A121, A129, A143}
+%
+\item p8.c1.\autocite{A141}
+\item p8.c1.\autocite{A144, A145}
+\item p8.c1.\autocite{A146}
+\item p8.c1.\autocite{A145}
+\item p8.c1.\autocite{A128}
+\item p8.c1.\autocite{A147}
+\item p8.c1.\autocite{A145}
+\item p8.c1.\autocite{A135}
+\item p8.c1.\autocite{A145}
+\item p8.c1.\autocite{A114}
+\item p8.c1.\autocite{A57, A125}
+\item p8.c1.\autocite{A73}
+\item p8.c2.\autocite{A91, A127, A122}
+\item p8.c2.\autocite{A148}
+\item p8.c2.\autocite{A112}
+\item p8.c2.\autocite{A63, A130, A132, A149}
+\item p8.c2.\autocite{A132}
+\item p8.c2.\autocite{A132}
+\item p8.c2.\autocite{A63, A127, A130, A132}
+%
+\item p9.c1.\autocite{A127}
+\item p9.c1.\autocite{A127}
+\item p9.c1.\autocite{A28, A34, A35, A39, A56, A58, A57, A63, A81, A132, A143, A151, A153, A154, A150, A152}
+\item p9.c1.\autocite{A40, A127}
+\item p9.c1.\autocite{A155}
+\item p9.c1.\autocite{A40, A71, A114}
+\item p9.c1.\autocite{A114}
+\item p9.c1.\autocite{A50, A151}
+\item p9.c1.\autocite{A157}
+\item p9.c1.\autocite{A158}
+\item p9.c1.\autocite{A158, A160, A156, A159}
+\item p9.c1.\autocite{A127}
+\item p9.c1.\autocite{A39, A62}
+\item p9.c1.\autocite{A52}
+\item p9.c1.\autocite{A117}
+\item p9.c1.\autocite{A156}
+\item p9.c2.\autocite{A116}
+\item p9.c2.\autocite{A121}
+\item p9.c2.\autocite{A3, A34, A35, A39, A40, A41, A56, A58, A57, A64, A114, A116, A122, A129, A154, A161}
+\item p9.c2.\autocite{A58, A63, A127, A125, A122}
+\item p9.c2.\autocite{A127}
+\item p9.c2.\autocite{A39}
+\item p9.c2.\autocite{A114}
+\item p9.c2.\autocite{A132}
+\item p9.c2.\autocite{A34}
+\item p9.c2.\autocite{A130}
+\item p9.c2.\autocite{A162}
+\item p10.c1.\autocite{A163}
+\item p10.c1.\autocite{A164}
+\item p10.c1.\autocite{A138}
+\item p10.c1.\autocite{A114}
+\item p10.c1.\autocite{A114}
+\item p10.c1.\autocite{A34}
+\item p10.c1.\autocite{A3, A165}
+\item p10.c1.\autocite{A71}
+\item p10.c2.\autocite{A30}
+\item p10.c2.\autocite{A167}
+\item p10.c2.\autocite{A74, A130, A168}
+\item p10.c2.\autocite{A35, A169}
+\item p10.c2.\autocite{A42, A134}
+\item p10.c2.\autocite{A170}
+
+\end{enumerate}
+
+% \printbibliography
+\end{document}

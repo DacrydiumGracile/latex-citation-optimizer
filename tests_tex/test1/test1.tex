@@ -1,0 +1,44 @@
+\documentclass{article}
+\begin{filecontents}{\jobname.bib}
+@article{Masci2005,
+author = {Masci, Bernardo and Thu\'{e}ry, Pierre},
+journal = {Polyhedron},
+pages = {229--237},
+volume = {24},
+year = {2005}
+}
+@Article{Barriault2016,
+author ="McCallum, T. and Barriault, L.",
+journal  ="Chem. Sci.",
+year  ="2016",
+}
+@Article{Meyer2016,
+author ="Rosenzweig, Michael W and Scheurer, Andreas and Heinemann, Frank and Alvarez Lamsfus, Carlos and Maron, Laurent and Andrez, Julie and Mazzanti, M and Meyer, Karsten",
+journal  ="Chem. Sci.",
+year  ="2016",
+}
+@Article{Song2016,
+author ="Bi, Ye and Chen, Cheng and Zhao, Yifang and Zhang, Yiquan and Jiang, Shang-Da and Wang, Bing-Wu and Han, Junbo and Sun, Jun Liang and Bian, Zuqiang and Wang, Zheming and Gao, Song",
+journal  ="Chem. Sci.",
+year  ="2016",
+}
+@Article{Lescouezec2016,
+author ="Garnier, Delphine and Jimenez, Juan Ramon and Li, Yanling and von Bardeleben, Jurgen and Journaux, Yves and Augenstein, Timo and Moos, Eric and Gamer, Michael T and Breher, Frank and Lescouezec, Rodrigue",
+journal  ="Chem. Sci.",
+year  ="2016",
+}
+\end{filecontents}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[backend=biber,style=chem-rsc]{biblatex}
+\addbibresource{test1.bib}
+
+\begin{document}
+Here I introduce some prior literature in the feild in reverse date order.
+Except a bunch of them are the same year, so the order is then arbirary.\autocite{Lescouezec2016,Song2016,Meyer2016,Barriault2016,Masci2005}
+This means when I cite say, three of them that share a specific property, it gets ugly.\autocite{Lescouezec2016,Song2016,Barriault2016}
+
+
+\printbibliography
+\end{document}

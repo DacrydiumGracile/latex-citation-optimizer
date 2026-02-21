@@ -1,0 +1,33 @@
+# Python-generated files  
+__pycache__/  
+*.py[oc]  
+build/  
+wheels/  
+*.egg-info  
+# Project files  
+.venv  
+.idea/  
+.DS_Store  
+.env  
+.vscode/  
+.mypy_cache/
+
+images/
+experiment/
+old/
+backup/
+*.aux
+*.fls
+*.fdb_latexmk
+mamsmath/
+*.dvi
+*.idx
+*.ilg
+*.ind
+*.out
+*.toc
+*.cov
+*.pdf
+*.log
+*.diff
+auto_tests/tests/**/patch*

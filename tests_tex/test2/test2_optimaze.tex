@@ -1,0 +1,24 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[backend=biber,style=chem-rsc]{biblatex}
+\usepackage{color}
+\usepackage{multicol}
+\DeclareFieldFormat{labelnumber}{\textcolor{red}{#1}}
+
+\addbibresource{test2.bib}
+\begin{document}
+\begin{enumerate}
+\item This article is based on the works\autocite{A13, A15, A9, A11, A3, A7, A5, A1, A2, A4, A19, A8, A6, A17, A10, A16, A20, A14, A18, A12} of the famous author AAA.
+\item We first examine earlier work\autocite{A9, A11, A3, A7, A5, A1} that laid the foundation for subsequent research.
+\item As the author himself notes, they were inspired by the works\autocite{B7, B5, B3, B9, B1, B2, B4, B8, B6} of another famous author BBB.
+\item At the same time, as the author of the CCC notes in his works\autocite{C2, C1, C5, C3, C4}. The famous work `TEST'\autocite{A1} is based largely not only on the works\autocite{B7, B5, B3, B9, B1} of the early twentieth century, but also on the later works\autocite{B2, B4, B8, B6} of the author BBB. 
+\item The later works\autocite{A10, A16, A20, A14, A18, A12, B7, B5, B3} of the author AAA and author BBB were researched and analyzed by the author DDD in his equally well-known articles\autocite{D6, D2, D4, D3, D5, D1}.
+\item Contemporaries often refer to articles\autocite{D3, D5, D1} that were included in the famous TTT magazine. At the same time, they forget that the articles\autocite{D6, D2, D4} that were included in the lesser-known MMM magazine laid the foundation for further research.
+\item I'm tired of making things up :), but we'll refer to some of their works\autocite{A16, A20, A14, A18}. And also these\autocite{A3, A7, A5, A1, C1, C5, C3} and\autocite{A13, A15, C2, C1, E2, E1}.
+\end{enumerate}
+\begin{multicols}{6}
+\printbibliography[title={Ref}]
+\end{multicols}
+\end{document}
